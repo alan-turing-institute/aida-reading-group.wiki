@@ -11,4 +11,14 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 * Date: Thursday 23 November, 2pm
 	* [Anomaly Detection: A Survey](http://cucis.ece.northwestern.edu/projects/DMS/publications/AnomalyDetection.pdf); Varun Chandola, Arindam Banerjee and Vipin Kumar, 2009.
 * Date: Thursday 30 November, 2pm
+	* [Research directions in data wrangling: Visualizations and transformations for usable and credible data](https://idl.cs.washington.edu/files/2011-DataWrangling-IVJ.pdf); Sean Kandel, Jeffrey Heer, Catherine Plaisant, Jessie Kennedy, Frank van Ham, Nathalie Henry Riche, Chris Weaver, Bongshin Lee, Dominique Brodbeck and Paolo Buono, 2011.
 * Date: Thursday 14 December, 2pm
+
+
+## Suggested Papers Queue
+
+* [PADS: A domain-specific language for processing ad hoc data](https://pads.cs.tufts.edu/papers/pldi.pdf); Kathleen Fisher and Robert Gruber, 2005.
+* [LearnPADS: Automatic Tool Generation from Ad Hoc Data](https://www.cs.princeton.edu/~dpw/papers/pads-sigmod08.pdf); Kathleen Fisher, David Walker and Kenny Zhu, 2008.
+* [A Description Logic Primer](https://arxiv.org/pdf/1201.4089v3.pdf); Markus Krötzsch, František Simančík and Ian Horrocks, 2013.
+* [The State of the Art inIntegrating Machine Learning into Visual Analytics](https://research.aston.ac.uk/portal/files/21975453/Integrating_machine_learning_into_visual_analytics.pdf); Alex Endert, William Ribarsky, Cagatay Turkay, William Wong, Ian Nabney, Ignacio Díaz Blanco and Frabice Rossi, 2017.
+* [Visual Analytics: Definition, Process and Challenges](https://hal-lirmm.ccsd.cnrs.fr/lirmm-00272779/document); Daniel Keim, Gennady Andrienko, Jean-Daniel Fekete, Carsten Görg, Jörn Kohlhammer and Guy Melançon, 2008.
