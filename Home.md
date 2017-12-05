@@ -22,3 +22,4 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 * [A Description Logic Primer](https://arxiv.org/pdf/1201.4089v3.pdf); Markus Krötzsch, František Simančík and Ian Horrocks, 2013.
 * [The State of the Art inIntegrating Machine Learning into Visual Analytics](https://research.aston.ac.uk/portal/files/21975453/Integrating_machine_learning_into_visual_analytics.pdf); Alex Endert, William Ribarsky, Cagatay Turkay, William Wong, Ian Nabney, Ignacio Díaz Blanco and Frabice Rossi, 2017.
 * [Visual Analytics: Definition, Process and Challenges](https://hal-lirmm.ccsd.cnrs.fr/lirmm-00272779/document); Daniel Keim, Gennady Andrienko, Jean-Daniel Fekete, Carsten Görg, Jörn Kohlhammer and Guy Melançon, 2008.
+* [A survey of intelligent assistants for data analysis](https://lirias.kuleuven.be/bitstream/123456789/334193/1/IDAJournal.pdf); Floarea Serban, Joaquin Vanschoren, Jörg-Uwe Kietz and 
