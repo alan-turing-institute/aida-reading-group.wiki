@@ -26,7 +26,7 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 * Date: Thursday 19 April 2018, 2pm
 	* [A survey of intelligent assistants for data analysis](https://lirias.kuleuven.be/bitstream/123456789/334193/1/IDAJournal.pdf); Floarea Serban, Joaquin Vanschoren, Jörg-Uwe Kietz and Abraham Bernstein, 2013.
 * Date: Thursday 3 May 2018, 2pm
-* [Generating Sentences Using a Dynamic Canvas](http://web4.cs.ucl.ac.uk/staff/D.Barber/publications/Shah-Zheng.pdf); Harshil Shah, Bowen Zheng, David Barber
+	* [Generating Sentences Using a Dynamic Canvas](http://web4.cs.ucl.ac.uk/staff/D.Barber/publications/Shah-Zheng.pdf); Harshil Shah, Bowen Zheng, David Barber
 
 ## Suggested Papers Queue
 
