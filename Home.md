@@ -25,6 +25,8 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 	* [A Formal Framework for Probabilistic Unclean Databases](https://arxiv.org/pdf/1801.06750.pdf); Christopher De Sa, Ihab F. Ilyas, Benny Kimelfeld, Christopher Ré, and Theodoros Rekatsinas, 2018.
 * Date: Thursday 19 April 2018, 2pm
 	* [A survey of intelligent assistants for data analysis](https://lirias.kuleuven.be/bitstream/123456789/334193/1/IDAJournal.pdf); Floarea Serban, Joaquin Vanschoren, Jörg-Uwe Kietz and Abraham Bernstein, 2013.
+* Date: Thursday 3 May 2018, 2pm
+        * [Generating Sentences Using a Dynamic Canvas](http://web4.cs.ucl.ac.uk/staff/D.Barber/publications/Shah-Zheng.pdf); Harshil Shah, Bowen Zheng, David Barber
 
 ## Suggested Papers Queue
 
@@ -52,8 +54,6 @@ Integrating Machine Learning into Visual Analytics](https://research.aston.ac.uk
 * [Statistical Distortion: Consequences of Data Cleaning](http://vldb.org/pvldb/vol5/p1674_tamraparnidasu_vldb2012.pdf); Tamraparni Dasu, Ji Meng Loh
 
 * [Data Context Informed Data Wrangling](http://personalpages.manchester.ac.uk/staff/nikolaos.konstantinou/papers/Koehler-BigData2017.pdf); Martin Koehler, Alex Bogatu, Cristina Civili, Nikolaos Konstantinou, Edward Abel, Alvaro A. A. Fernandes, John Keane, Leonid Libkin and Norman W. Paton
-
-* [Generating Sentences Using a Dynamic Canvas](http://web4.cs.ucl.ac.uk/staff/D.Barber/publications/Shah-Zheng.pdf); Harshil Shah, Bowen Zheng, David Barber
 
 * [Smoke: Fine-grained Lineage at Interactive Speed](https://arxiv.org/pdf/1801.07237.pdf); Fotis Psallidas and Eugene Wu, 2018.
 
