@@ -1,11 +1,10 @@
 # AIDA Reading Group
 
-
 The purpose of this Wiki is to schedule the reading group meetings and the papers that are going to be read in each session.
 
 ## Schedule
 
-* Date: Thursday 9 November 2017, 2pm
+* Date: Thursday 09 November 2017, 2pm
 	* [Wrangler: Interactive visual specification of data transformation scripts](http://vis.stanford.edu/files/wrangler.pdf); Sean Kandel, Andreas Paepcke, Joseph Hellerstein, and Jeffrey Heer, 2011.
 	* [Proactive wrangling: mixed-initiative end-user programming of data transformation scripts](http://www.pgbovine.net/publications/Proactive-Wrangler-mixed-initiative-data-cleaning_UIST-2011.pdf); Philip J Guo,  Sean Kandel, Joseph M Hellerstein, and Jeffrey Heer, 2011.
 * Date: Thursday 23 November 2017, 2pm
@@ -16,13 +15,50 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 	* [Entity Resolution: Tutorial](http://www.umiacs.umd.edu/~getoor/Tutorials/ER_ASONAM2012.pdf); Lise Getoor and Ashwin Machanavajjhala, 2012
 * Date: Thursday 25 January 2018, 2pm
 	* [BoostClean: Automated Error Detection and Repair for Machine Learning](https://arxiv.org/pdf/1711.01299.pdf); Sanjay Krishnan, Michael J. Franklin, Ken Goldberg and Eugene Wu, 2017
-
+* Date: Thursday 08 February 2018, 2pm
+	* [A Probabilistic Approach to String Transformation](http://www.projectsgoal.com/download_projects/data-mining/data-mining-projects-GDM00143.pdf); Ziqi Wang, Gu Xu, Hang Li, and Ming Zhang. 2013.
+* Date: Thursday 15 February 2018, 2pm
+	* [DeepType: Multilingual Entity Linking by Neural Type System Evolution](https://arxiv.org/abs/1802.01021); Jonathan Raiman, Olivier Raiman, 2018.
+* Date: Thursday 22 February 2018, 2pm
+	* [Human-in-the-Loop Challenges for Entity Matching: A Midterm Report](http://pages.cs.wisc.edu/~anhai/papers1/hil-in-em-hilda17.pdf); AnHai Doan, Adel Ardalan, Jeffrey Ballard, Sanjib Das, Yash Govind, Pradap Konda, Han Li, Sidharth Mudgal, Erik Paulson, Paul Suganthan G.C., Haojun Zhang. 2017.
+* Date: Thursday 01 March 2018, 2pm
+	* [A Formal Framework for Probabilistic Unclean Databases](https://arxiv.org/pdf/1801.06750.pdf); Christopher De Sa, Ihab F. Ilyas, Benny Kimelfeld, Christopher Ré, and Theodoros Rekatsinas, 2018.
+* Date: Thursday 19 April 2018, 2pm
+	* [A survey of intelligent assistants for data analysis](https://lirias.kuleuven.be/bitstream/123456789/334193/1/IDAJournal.pdf); Floarea Serban, Joaquin Vanschoren, Jörg-Uwe Kietz and Abraham Bernstein, 2013.
 
 ## Suggested Papers Queue
 
 * [PADS: A domain-specific language for processing ad hoc data](https://pads.cs.tufts.edu/papers/pldi.pdf); Kathleen Fisher and Robert Gruber, 2005.
 * [LearnPADS: Automatic Tool Generation from Ad Hoc Data](https://www.cs.princeton.edu/~dpw/papers/pads-sigmod08.pdf); Kathleen Fisher, David Walker and Kenny Zhu, 2008.
 * [A Description Logic Primer](https://arxiv.org/pdf/1201.4089v3.pdf); Markus Krötzsch, František Simančík and Ian Horrocks, 2013.
-* [The State of the Art inIntegrating Machine Learning into Visual Analytics](https://research.aston.ac.uk/portal/files/21975453/Integrating_machine_learning_into_visual_analytics.pdf); Alex Endert, William Ribarsky, Cagatay Turkay, William Wong, Ian Nabney, Ignacio Díaz Blanco and Frabice Rossi, 2017.
+* [The State of the Art in
+Integrating Machine Learning into Visual Analytics](https://research.aston.ac.uk/portal/files/21975453/Integrating_machine_learning_into_visual_analytics.pdf); Alex Endert, William Ribarsky, Cagatay Turkay, William Wong, Ian Nabney, Ignacio Díaz Blanco and Frabice Rossi, 2017.
 * [Visual Analytics: Definition, Process and Challenges](https://hal-lirmm.ccsd.cnrs.fr/lirmm-00272779/document); Daniel Keim, Gennady Andrienko, Jean-Daniel Fekete, Carsten Görg, Jörn Kohlhammer and Guy Melançon, 2008.
 * [A survey of intelligent assistants for data analysis](https://lirias.kuleuven.be/bitstream/123456789/334193/1/IDAJournal.pdf); Floarea Serban, Joaquin Vanschoren, Jörg-Uwe Kietz and Abraham Bernstein, 2013.
+
+* [The State of the Art in Integrating Machine Learning into Visual Analytics](https://research.aston.ac.uk/portal/files/21975453/Integrating_machine_learning_into_visual_analytics.pdf); Alex Endert, William Ribarsky, Cagatay Turkay, William Wong, Ian Nabney, Ignacio Díaz Blanco and Frabice Rossi, 2017.
+
+* [Visual Analytics: Definition, Process and Challenges](https://hal-lirmm.ccsd.cnrs.fr/lirmm-00272779/document); Daniel Keim, Gennady Andrienko, Jean-Daniel Fekete, Carsten Görg, Jörn Kohlhammer and Guy 
+  Melançon, 2008.
+
+* [Detecting Data Errors: Where are we and what needs to be done?](http://www.vldb.org/pvldb/vol9/p993-abedjan.pdf); Ziawasch Abedjan, Xu Chul Dong Deng, Raul Castro Fernandez, Ihab F. Ilyasl Mourad Ouzzani, Paolo Papotti, Michael Stonebraker, Nan Tang
+
+* [Ontology Based Access to Exploration Data at Statoil](https://www.duo.uio.no/bitstream/handle/10852/48486/main-iswc15.pdf?sequence=1); E. Kharlamov, D.  Hovland, E. Jiménez-Ruiz, D. Lanti, H. Lie, C. Pinkel, M. Rezk, M. G.  Skjæveland, E. Thorstensen, G. Xiao, D. Zheleznyakov, I. Horrocks
+
+* [BayesDB: A probabilistic programming system for querying the probable implications of data](https://arxiv.org/pdf/1512.05006.pdf); Vikash Mansinghka, Richard Tibbetts, Jay Baxter, Pat Shafto, Baxter Eaves
+
+* [A Review of Relational Machine Learning for Knowledge Graphs](https://arxiv.org/pdf/1503.00759.pdf); Maximilian Nickel, Kevin Murphy, Volker Tresp, Evgeniy Gabrilovich
+
+* [Statistical Distortion: Consequences of Data Cleaning](http://vldb.org/pvldb/vol5/p1674_tamraparnidasu_vldb2012.pdf); Tamraparni Dasu, Ji Meng Loh
+
+* [Data Context Informed Data Wrangling](http://personalpages.manchester.ac.uk/staff/nikolaos.konstantinou/papers/Koehler-BigData2017.pdf); Martin Koehler, Alex Bogatu, Cristina Civili, Nikolaos Konstantinou, Edward Abel, Alvaro A. A. Fernandes, John Keane, Leonid Libkin and Norman W. Paton
+
+* [Generating Sentences Using a Dynamic Canvas](http://web4.cs.ucl.ac.uk/staff/D.Barber/publications/Shah-Zheng.pdf); Harshil Shah, Bowen Zheng, David Barber
+
+* [Smoke: Fine-grained Lineage at Interactive Speed](https://arxiv.org/pdf/1801.07237.pdf); Fotis Psallidas and Eugene Wu, 2018.
+
+* [HoloClean: Holistic Data Repairs with Probabilistic Inference](https://pdfs.semanticscholar.org/3729/ef7703006d2b17a3d5215654cc3e7bb694a1.pdf); Theodoros Rekatsinas, Xu Chu, Ihab F. Ilyas, Christopher Ré, 2017.
+
+* [ActiveClean: Interactive Data Cleaning for Statistical Modeling](http://www.cs.columbia.edu/~ewu/files/papers/activeclean-vldb16.pdf); Sanjay Krishnan, Jiannan Wang, Eugene Wu, Michael J. Franklin, Ken Goldberg, 2016.
+
+* [SampleClean: Fast and Reliable Analytics on Dirty Data](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.701.6259&rep=rep1&type=pdf); Sanjay Krishnan, Jiannan Wang, Michael J. Franklin, Ken Goldberg, Tim Kraska, Tova Milo, Eugene Wu.
