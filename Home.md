@@ -40,9 +40,6 @@ Integrating Machine Learning into Visual Analytics](https://research.aston.ac.uk
 
 * [The State of the Art in Integrating Machine Learning into Visual Analytics](https://research.aston.ac.uk/portal/files/21975453/Integrating_machine_learning_into_visual_analytics.pdf); Alex Endert, William Ribarsky, Cagatay Turkay, William Wong, Ian Nabney, Ignacio Díaz Blanco and Frabice Rossi, 2017.
 
-* [Visual Analytics: Definition, Process and Challenges](https://hal-lirmm.ccsd.cnrs.fr/lirmm-00272779/document); Daniel Keim, Gennady Andrienko, Jean-Daniel Fekete, Carsten Görg, Jörn Kohlhammer and Guy 
-  Melançon, 2008.
-
 * [Detecting Data Errors: Where are we and what needs to be done?](http://www.vldb.org/pvldb/vol9/p993-abedjan.pdf); Ziawasch Abedjan, Xu Chul Dong Deng, Raul Castro Fernandez, Ihab F. Ilyasl Mourad Ouzzani, Paolo Papotti, Michael Stonebraker, Nan Tang
 
 * [Ontology Based Access to Exploration Data at Statoil](https://www.duo.uio.no/bitstream/handle/10852/48486/main-iswc15.pdf?sequence=1); E. Kharlamov, D.  Hovland, E. Jiménez-Ruiz, D. Lanti, H. Lie, C. Pinkel, M. Rezk, M. G.  Skjæveland, E. Thorstensen, G. Xiao, D. Zheleznyakov, I. Horrocks
