@@ -61,3 +61,5 @@ Integrating Machine Learning into Visual Analytics](https://research.aston.ac.uk
 * [SampleClean: Fast and Reliable Analytics on Dirty Data](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.701.6259&rep=rep1&type=pdf); Sanjay Krishnan, Jiannan Wang, Michael J. Franklin, Ken Goldberg, Tim Kraska, Tova Milo, Eugene Wu.
 
 * [DataXFormer: A Robust Transformation Discovery System](https://cs.uwaterloo.ca/~ilyas/papers/AbedjanICDE16.pdf); Ziawasch Abedjan, John Morcos, Ihab F. Ilyas, Mourad Ouzzani, Paolo Papotti, Michael Stonebraker, (2016).
+
+* [Data Curation at Scale: The Data Tamer System](https://cs.uwaterloo.ca/~ilyas/papers/StonebrakerCIDR2013.pdf); Stonebraker et al., (2013).
