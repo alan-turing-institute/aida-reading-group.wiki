@@ -63,3 +63,5 @@ Integrating Machine Learning into Visual Analytics](https://research.aston.ac.uk
 * [DataXFormer: A Robust Transformation Discovery System](https://cs.uwaterloo.ca/~ilyas/papers/AbedjanICDE16.pdf); Ziawasch Abedjan, John Morcos, Ihab F. Ilyas, Mourad Ouzzani, Paolo Papotti, Michael Stonebraker, (2016).
 
 * [Data Curation at Scale: The Data Tamer System](https://cs.uwaterloo.ca/~ilyas/papers/StonebrakerCIDR2013.pdf); Stonebraker et al., (2013).
+
+* [KATARA: A Data Cleaning System Powered by Knowledge Bases and Crowdsourcing](https://cs.uwaterloo.ca/~ilyas/papers/ChuSIGMOD2015.pdf); Chu et al. (2015)
