@@ -27,14 +27,14 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 	* [A survey of intelligent assistants for data analysis](https://lirias.kuleuven.be/bitstream/123456789/334193/1/IDAJournal.pdf); Floarea Serban, Joaquin Vanschoren, Jörg-Uwe Kietz and Abraham Bernstein, 2013.
 * Date: Thursday 3 May 2018, 2pm
 	* [Generating Sentences Using a Dynamic Canvas](http://web4.cs.ucl.ac.uk/staff/D.Barber/publications/Shah-Zheng.pdf); Harshil Shah, Bowen Zheng, David Barber
+* Date: Thursday 31 May 2018, 2pm
+	* [A Description Logic Primer](https://arxiv.org/pdf/1201.4089v3.pdf); Markus Krötzsch, František Simančík and Ian Horrocks, 2013.
 
 ## Suggested Papers Queue
 
 * [PADS: A domain-specific language for processing ad hoc data](https://pads.cs.tufts.edu/papers/pldi.pdf); Kathleen Fisher and Robert Gruber, 2005.
 * [LearnPADS: Automatic Tool Generation from Ad Hoc Data](https://www.cs.princeton.edu/~dpw/papers/pads-sigmod08.pdf); Kathleen Fisher, David Walker and Kenny Zhu, 2008.
-* [A Description Logic Primer](https://arxiv.org/pdf/1201.4089v3.pdf); Markus Krötzsch, František Simančík and Ian Horrocks, 2013.
-* [The State of the Art in
-Integrating Machine Learning into Visual Analytics](https://research.aston.ac.uk/portal/files/21975453/Integrating_machine_learning_into_visual_analytics.pdf); Alex Endert, William Ribarsky, Cagatay Turkay, William Wong, Ian Nabney, Ignacio Díaz Blanco and Frabice Rossi, 2017.
+* [The State of the Art in Integrating Machine Learning into Visual Analytics](https://research.aston.ac.uk/portal/files/21975453/Integrating_machine_learning_into_visual_analytics.pdf); Alex Endert, William Ribarsky, Cagatay Turkay, William Wong, Ian Nabney, Ignacio Díaz Blanco and Frabice Rossi, 2017.
 * [Visual Analytics: Definition, Process and Challenges](https://hal-lirmm.ccsd.cnrs.fr/lirmm-00272779/document); Daniel Keim, Gennady Andrienko, Jean-Daniel Fekete, Carsten Görg, Jörn Kohlhammer and Guy Melançon, 2008.
 * [A survey of intelligent assistants for data analysis](https://lirias.kuleuven.be/bitstream/123456789/334193/1/IDAJournal.pdf); Floarea Serban, Joaquin Vanschoren, Jörg-Uwe Kietz and Abraham Bernstein, 2013.
 
