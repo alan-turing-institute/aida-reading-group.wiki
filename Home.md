@@ -65,3 +65,5 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 * [Data Curation at Scale: The Data Tamer System](https://cs.uwaterloo.ca/~ilyas/papers/StonebrakerCIDR2013.pdf); Stonebraker et al., (2013).
 
 * [KATARA: A Data Cleaning System Powered by Knowledge Bases and Crowdsourcing](https://cs.uwaterloo.ca/~ilyas/papers/ChuSIGMOD2015.pdf); Chu et al. (2015)
+
+* [Tabular Data Cleaning and Linked Data Generation with Grafterizer](https://pdfs.semanticscholar.org/0275/3eb8c7bead7ff09ef6b47ef5d28a801206ad.pdf); Sukhobok et al. (2016)
