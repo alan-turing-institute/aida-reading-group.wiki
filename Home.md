@@ -71,3 +71,7 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 * [KATARA: A Data Cleaning System Powered by Knowledge Bases and Crowdsourcing](https://cs.uwaterloo.ca/~ilyas/papers/ChuSIGMOD2015.pdf); Chu et al. (2015)
 
 * [Tabular Data Cleaning and Linked Data Generation with Grafterizer](https://pdfs.semanticscholar.org/0275/3eb8c7bead7ff09ef6b47ef5d28a801206ad.pdf); Sukhobok et al. (2016)
+
+* [Multi-level Semantic Labelling of Numerical Values](http://www-kasm.nii.ac.jp/iswc2016/papers/paper_M200_.pdf); Neumaier et al. (2016)
+
+* [Data Integration for Open Data on the Web](http://epub.wu.ac.at/5805/1/neum-etal-RW2017.pdf); Neumaier et al. (2017)
