@@ -31,6 +31,8 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 	* [A Description Logic Primer](https://arxiv.org/pdf/1201.4089v3.pdf); Markus Krötzsch, František Simančík and Ian Horrocks, 2013.
 * Date: Thursday 14 June 2018, 2pm
 	* [Capturing Industrial Information Models with Ontologies and Constraints](http://www.cs.ox.ac.uk/files/8278/ISWC16_ModelManager.pdf); Evgeny Kharlamov et al., 2016.
+* Date: Thursday 28 June 2018, 2pm
+	* [ProvDB: A System for Lifecycle Management of Collaborative Analysis Workflows](https://arxiv.org/abs/1610.04963); Hui Miao, Amit Chavan, Amol Deshpande, 2016.
 
 ## Suggested Papers Queue
 
