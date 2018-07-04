@@ -77,3 +77,5 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 * [Multi-level Semantic Labelling of Numerical Values](http://www-kasm.nii.ac.jp/iswc2016/papers/paper_M200_.pdf); Neumaier et al. (2016)
 
 * [Data Integration for Open Data on the Web](http://epub.wu.ac.at/5805/1/neum-etal-RW2017.pdf); Neumaier et al. (2017)
+
+* [Belief Propagation with Strings](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/02/BeliefPropagationWithStrings2014.pdf); Boris Yangel et al. (2014)
