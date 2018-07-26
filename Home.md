@@ -33,6 +33,11 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 	* [Capturing Industrial Information Models with Ontologies and Constraints](http://www.cs.ox.ac.uk/files/8278/ISWC16_ModelManager.pdf); Evgeny Kharlamov et al., 2016.
 * Date: Thursday 28 June 2018, 2pm
 	* [ProvDB: A System for Lifecycle Management of Collaborative Analysis Workflows](https://arxiv.org/abs/1610.04963); Hui Miao, Amit Chavan, Amol Deshpande, 2016.
+* Date: Thursday 12 July 2018, 2pm
+	* [A Machine Learning Framework for Programming by Example](http://proceedings.mlr.press/v28/menon13.pdf); Menon et al., 2013.
+* Date: Thursday 26 July 2018, 2pm
+	* [KATARA: A Data Cleaning System Powered by Knowledge Bases and Crowdsourcing](https://cs.uwaterloo.ca/~ilyas/papers/ChuSIGMOD2015.pdf); Chu et al., 2015.
+
 
 ## Suggested Papers Queue
 
@@ -69,8 +74,6 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 * [DataXFormer: A Robust Transformation Discovery System](https://cs.uwaterloo.ca/~ilyas/papers/AbedjanICDE16.pdf); Ziawasch Abedjan, John Morcos, Ihab F. Ilyas, Mourad Ouzzani, Paolo Papotti, Michael Stonebraker, (2016).
 
 * [Data Curation at Scale: The Data Tamer System](https://cs.uwaterloo.ca/~ilyas/papers/StonebrakerCIDR2013.pdf); Stonebraker et al., (2013).
-
-* [KATARA: A Data Cleaning System Powered by Knowledge Bases and Crowdsourcing](https://cs.uwaterloo.ca/~ilyas/papers/ChuSIGMOD2015.pdf); Chu et al. (2015)
 
 * [Tabular Data Cleaning and Linked Data Generation with Grafterizer](https://pdfs.semanticscholar.org/0275/3eb8c7bead7ff09ef6b47ef5d28a801206ad.pdf); Sukhobok et al. (2016)
 
