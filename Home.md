@@ -37,6 +37,8 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 	* [A Machine Learning Framework for Programming by Example](http://proceedings.mlr.press/v28/menon13.pdf); Menon et al., 2013.
 * Date: Thursday 26 July 2018, 2pm
 	* [KATARA: A Data Cleaning System Powered by Knowledge Bases and Crowdsourcing](https://cs.uwaterloo.ca/~ilyas/papers/ChuSIGMOD2015.pdf); Chu et al., 2015.
+* Date: Thursday 9 August 2018, 2pm
+	* [Bayesian Time Series Forecasting with Changepoint and Anomaly Detection](https://openreview.net/pdf?id=rJLTTe-0W);
 
 
 ## Suggested Papers Queue
