@@ -39,6 +39,18 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 	* [KATARA: A Data Cleaning System Powered by Knowledge Bases and Crowdsourcing](https://cs.uwaterloo.ca/~ilyas/papers/ChuSIGMOD2015.pdf); Chu et al., 2015.
 * Date: Thursday 9 August 2018, 2pm
 	* [Bayesian Time Series Forecasting with Changepoint and Anomaly Detection](https://openreview.net/pdf?id=rJLTTe-0W);
+* Date: Thursday 6 September 2018, 2pm
+	* [A Review of Relational Machine Learning for Knowledge Graphs](http://www.dbs.ifi.lmu.de/~tresp/papers/1503.00759v3.pdf);
+* Date: Thursday 20 September 2018, 2pm
+	* [A Review of Relational Machine Learning for Knowledge Graphs](http://www.dbs.ifi.lmu.de/~tresp/papers/1503.00759v3.pdf);
+* Date: Thursday 18 October 2018, 3pm
+	* [Profiling Relational Data – A Survey](https://hpi.de/naumann/publications/all-publications.html?tx_extbibsonomycsl_publicationlist%5BuserName%5D=import_isg&tx_extbibsonomycsl_publicationlist%5BintraHash%5D=fc4e5974e778c6bf4799ec4e6d37700f&tx_extbibsonomycsl_publicationlist%5BfileName%5D=dataprofiling_main.pdf&tx_extbibsonomycsl_publicationlist%5Bcontroller%5D=Document&cHash=8a82f13c971ac91a7d067779dbd607f8)
+* Date: Thursday 1 November 2018, 3pm
+	* [Towards Automating Relational Data Wrangling](https://pdfs.semanticscholar.org/9712/068318cb9ada3c26c06f5d0352f96206e2c1.pdf)
+* Date: Thursday 15 November 2018, 3pm
+	* [Data Curation with Deep Learning (vision)](https://arxiv.org/pdf/1803.01384.pdf)
+* Date: Thursday 29 November 2018, 3pm
+	* [Detecting Data Errors: Where are we and what needs to be done?](http://www.vldb.org/pvldb/vol9/p993-abedjan.pdf)
 
 
 ## Suggested Papers Queue
@@ -47,19 +59,13 @@ The purpose of this Wiki is to schedule the reading group meetings and the paper
 
 * [LearnPADS: Automatic Tool Generation from Ad Hoc Data](https://www.cs.princeton.edu/~dpw/papers/pads-sigmod08.pdf); Kathleen Fisher, David Walker and Kenny Zhu, 2008.
 
-* [The State of the Art in Integrating Machine Learning into Visual Analytics](https://research.aston.ac.uk/portal/files/21975453/Integrating_machine_learning_into_visual_analytics.pdf); Alex Endert, William Ribarsky, Cagatay Turkay, William Wong, Ian Nabney, Ignacio Díaz Blanco and Frabice Rossi, 2017.
-
 * [Visual Analytics: Definition, Process and Challenges](https://hal-lirmm.ccsd.cnrs.fr/lirmm-00272779/document); Daniel Keim, Gennady Andrienko, Jean-Daniel Fekete, Carsten Görg, Jörn Kohlhammer and Guy Melançon, 2008.
 
 * [The State of the Art in Integrating Machine Learning into Visual Analytics](https://research.aston.ac.uk/portal/files/21975453/Integrating_machine_learning_into_visual_analytics.pdf); Alex Endert, William Ribarsky, Cagatay Turkay, William Wong, Ian Nabney, Ignacio Díaz Blanco and Frabice Rossi, 2017.
 
-* [Detecting Data Errors: Where are we and what needs to be done?](http://www.vldb.org/pvldb/vol9/p993-abedjan.pdf); Ziawasch Abedjan, Xu Chul Dong Deng, Raul Castro Fernandez, Ihab F. Ilyasl Mourad Ouzzani, Paolo Papotti, Michael Stonebraker, Nan Tang
-
 * [Ontology Based Access to Exploration Data at Statoil](https://www.duo.uio.no/bitstream/handle/10852/48486/main-iswc15.pdf?sequence=1); E. Kharlamov, D.  Hovland, E. Jiménez-Ruiz, D. Lanti, H. Lie, C. Pinkel, M. Rezk, M. G.  Skjæveland, E. Thorstensen, G. Xiao, D. Zheleznyakov, I. Horrocks
 
 * [BayesDB: A probabilistic programming system for querying the probable implications of data](https://arxiv.org/pdf/1512.05006.pdf); Vikash Mansinghka, Richard Tibbetts, Jay Baxter, Pat Shafto, Baxter Eaves
-
-* [A Review of Relational Machine Learning for Knowledge Graphs](https://arxiv.org/pdf/1503.00759.pdf); Maximilian Nickel, Kevin Murphy, Volker Tresp, Evgeniy Gabrilovich
 
 * [Statistical Distortion: Consequences of Data Cleaning](http://vldb.org/pvldb/vol5/p1674_tamraparnidasu_vldb2012.pdf); Tamraparni Dasu, Ji Meng Loh
 
